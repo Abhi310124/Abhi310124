@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 434" width="1000" height="434" role="img" aria-label="Layer range from silicon to web, mapped to the repository where each layer lives">
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0e1a"/>
+      <stop offset="0.55" stop-color="#101728"/>
+      <stop offset="1" stop-color="#0a0e1a"/>
+    </linearGradient>
+
+    <linearGradient id="hrule" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="980" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#7dd3fc" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#c084fc" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="spine" gradientUnits="userSpaceOnUse" x1="0" y1="406" x2="0" y2="64">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.35" stop-color="#a78bfa"/>
+      <stop offset="0.7" stop-color="#fbbf24"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#7dd3fc" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="clip"><rect width="1000" height="434" rx="18"/></clipPath>
+
+    <style>
+      .mono { font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+      .hdr  { font-size: 13px; letter-spacing: 3.4px; }
+      .lvl  { font-size: 11.5px; letter-spacing: 1.4px; }
+      .nm   { font-size: 14.5px; font-weight: 700; letter-spacing: 0.4px; }
+      .tech { font-size: 12.5px; letter-spacing: 0.3px; }
+      .repo { font-size: 11.5px; letter-spacing: 0.6px; }
+
+      .row { opacity: 0; animation: slide 0.75s cubic-bezier(.2,.7,.3,1) forwards; }
+      @keyframes slide { from { opacity:0; transform: translateX(-26px) } to { opacity:1; transform: translateX(0) } }
+
+      /* signal propagating upward through the layers, forever */
+      .pulse { animation: pulse 4.2s ease-in-out infinite; }
+      @keyframes pulse {
+        0%, 62%, 100% { opacity: 0.30; }
+        12%           { opacity: 1; }
+      }
+      .tint { animation: tint 4.2s ease-in-out infinite; }
+      @keyframes tint {
+        0%, 62%, 100% { opacity: 0; }
+        12%           { opacity: 0.13; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="434" fill="url(#panel)"/>
+    <rect width="1000" height="434" fill="url(#grid)"/>
+
+    <text class="mono hdr" x="24" y="32" fill="#7dd3fc">RANGE</text>
+    <text class="mono hdr" x="976" y="32" text-anchor="end" fill="#475569" style="letter-spacing:1.6px">
+      layer<tspan fill="#334155"> → </tspan>where it actually lives
+    </text>
+    <rect x="20" y="46" width="960" height="1.4" fill="url(#hrule)"/>
+
+    <!-- vertical spine with a travelling spark, silicon at the bottom -->
+    <rect x="9" y="64" width="2" height="342" fill="url(#spine)" opacity="0.5"/>
+    <circle cx="10" cy="406" r="4" fill="#e0f2fe">
+      <animate attributeName="cy" values="406;64" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.85;1" dur="4.2s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- ══ L7 ══ -->
+    <g class="row" style="animation-delay:.72s">
+      <rect x="20" y="64" width="960" height="42" rx="8" fill="#0f172e" stroke="#1e293b"/>
+      <rect class="tint" x="20" y="64" width="960" height="42" rx="8" fill="#38bdf8" style="animation-delay:1.08s"/>
+      <rect class="pulse" x="20" y="64" width="4.5" height="42" rx="2" fill="#38bdf8" style="animation-delay:1.08s"/>
+      <text class="mono lvl"  x="40"  y="90" fill="#475569">L7</text>
+      <text class="mono nm"   x="72"  y="90" fill="#e2e8f0">Web &amp; Mobile</text>
+      <text class="mono tech" x="250" y="90" fill="#94a3b8">Next.js · TypeScript · Tailwind · shadcn/ui</text>
+      <text class="mono repo" x="964" y="90" text-anchor="end" fill="#38bdf8">Smart-Waste-Management</text>
+    </g>
+
+    <!-- ══ L6 ══ -->
+    <g class="row" style="animation-delay:.62s">
+      <rect x="20" y="114" width="960" height="42" rx="8" fill="#0f172e" stroke="#1e293b"/>
+      <rect class="tint" x="20" y="114" width="960" height="42" rx="8" fill="#34d399" style="animation-delay:.90s"/>
+      <rect class="pulse" x="20" y="114" width="4.5" height="42" rx="2" fill="#34d399" style="animation-delay:.90s"/>
+      <text class="mono lvl"  x="40"  y="140" fill="#475569">L6</text>
+      <text class="mono nm"   x="72"  y="140" fill="#e2e8f0">Services &amp; APIs</text>
+      <text class="mono tech" x="250" y="140" fill="#94a3b8">Node · Express · JWT rotation · MongoDB</text>
+      <text class="mono repo" x="964" y="140" text-anchor="end" fill="#34d399">Video-Hosting-Backend</text>
+    </g>
+
+    <!-- ══ L5 ══ -->
+    <g class="row" style="animation-delay:.52s">
+      <rect x="20" y="164" width="960" height="42" rx="8" fill="#0f172e" stroke="#1e293b"/>
+      <rect class="tint" x="20" y="164" width="960" height="42" rx="8" fill="#fbbf24" style="animation-delay:.72s"/>
+      <rect class="pulse" x="20" y="164" width="4.5" height="42" rx="2" fill="#fbbf24" style="animation-delay:.72s"/>
+      <text class="mono lvl"  x="40"  y="190" fill="#475569">L5</text>
+      <text class="mono nm"   x="72"  y="190" fill="#e2e8f0">Enterprise CMS</text>
+      <text class="mono tech" x="250" y="190" fill="#94a3b8">Adobe AEM · Sling Models · OSGi · JCR</text>
+      <text class="mono repo" x="964" y="190" text-anchor="end" fill="#fbbf24">IBM · day job</text>
+    </g>
+
+    <!-- ══ L4 ══ -->
+    <g class="row" style="animation-delay:.42s">
+      <rect x="20" y="214" width="960" height="42" rx="8" fill="#0f172e" stroke="#1e293b"/>
+      <rect class="tint" x="20" y="214" width="960" height="42" rx="8" fill="#fb7185" style="animation-delay:.54s"/>
+      <rect class="pulse" x="20" y="214" width="4.5" height="42" rx="2" fill="#fb7185" style="animation-delay:.54s"/>
+      <text class="mono lvl"  x="40"  y="240" fill="#475569">L4</text>
+      <text class="mono nm"   x="72"  y="240" fill="#e2e8f0">Applied CV / ML</text>
+      <text class="mono tech" x="250" y="240" fill="#94a3b8">YOLOv8 · OpenCV · Raspberry Pi 5</text>
+      <text class="mono repo" x="964" y="240" text-anchor="end" fill="#fb7185">Crop-Protection · PATENT</text>
+    </g>
+
+    <!-- ══ L3 ══ -->
+    <g class="row" style="animation-delay:.32s">
+      <rect x="20" y="264" width="960" height="42" rx="8" fill="#0f172e" stroke="#1e293b"/>
+      <rect class="tint" x="20" y="264" width="960" height="42" rx="8" fill="#c084fc" style="animation-delay:.36s"/>
+      <rect class="pulse" x="20" y="264" width="4.5" height="42" rx="2" fill="#c084fc" style="animation-delay:.36s"/>
+      <text class="mono lvl"  x="40"  y="290" fill="#475569">L3</text>
+      <text class="mono nm"   x="72"  y="290" fill="#e2e8f0">OS Internals</text>
+      <text class="mono tech" x="250" y="290" fill="#94a3b8">schedulers · semaphores · IPC · threads</text>
+      <text class="mono repo" x="964" y="290" text-anchor="end" fill="#c084fc">Operating-System</text>
+    </g>
+
+    <!-- ══ L2 ══ -->
+    <g class="row" style="animation-delay:.22s">
+      <rect x="20" y="314" width="960" height="42" rx="8" fill="#0f172e" stroke="#1e293b"/>
+      <rect class="tint" x="20" y="314" width="960" height="42" rx="8" fill="#a78bfa" style="animation-delay:.18s"/>
+      <rect class="pulse" x="20" y="314" width="4.5" height="42" rx="2" fill="#a78bfa" style="animation-delay:.18s"/>
+      <text class="mono lvl"  x="40"  y="340" fill="#475569">L2</text>
+      <text class="mono nm"   x="72"  y="340" fill="#e2e8f0">Kernel / RTOS</text>
+      <text class="mono tech" x="250" y="340" fill="#94a3b8">PendSV switch · SysTick · TCBs · PSP stacks</text>
+      <text class="mono repo" x="964" y="340" text-anchor="end" fill="#a78bfa">MCU-Projects</text>
+    </g>
+
+    <!-- ══ L1 ══ -->
+    <g class="row" style="animation-delay:.12s">
+      <rect x="20" y="364" width="960" height="42" rx="8" fill="#0f172e" stroke="#1e293b"/>
+      <rect class="tint" x="20" y="364" width="960" height="42" rx="8" fill="#22d3ee" style="animation-delay:0s"/>
+      <rect class="pulse" x="20" y="364" width="4.5" height="42" rx="2" fill="#22d3ee" style="animation-delay:0s"/>
+      <text class="mono lvl"  x="40"  y="390" fill="#475569">L1</text>
+      <text class="mono nm"   x="72"  y="390" fill="#e2e8f0">Silicon</text>
+      <text class="mono tech" x="250" y="390" fill="#94a3b8">Cortex-M4 MMIO · NVIC · EXTI · no HAL</text>
+      <text class="mono repo" x="964" y="390" text-anchor="end" fill="#22d3ee">MCU-Projects</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="998.5" height="432.5" rx="18" fill="none" stroke="#334155" stroke-opacity="0.7"/>
+  </g>
+</svg>
