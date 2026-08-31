@@ -1,274 +1,228 @@
-<div align="center">
+```text
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║   ABHINAV SAI PAVAN KALYAN                                                 ║
+║   ──────────────────────────────────────────────────────────────────────   ║
+║   Application Developer · IBM India                                        ║
+║                                                                            ║
+║   Enterprise CMS (Adobe AEM)  ·  Backend Systems  ·  Bare-Metal Firmware   ║
+║                                                                            ║
+║   ◆  Guntur, Andhra Pradesh, India                                         ║
+║   ◆  Patent IN 202541034995 — AI Crop Protection (2025)                    ║
+║   ◆  B.E. CSE, Sathyabama Institute — GPA 8.32 / 10                        ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+```
 
-<!-- ═══════════════════════ HERO HEADER ═══════════════════════ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,40:302b63,80:24243e,100:0f3460&height=240&section=header&text=Abhinav%20Sai%20Pavan%20Kalyan&fontSize=52&fontColor=e0aaff&animation=twinkling&fontAlignY=38&desc=⚡%20Software%20Engineer%20%7C%20IBM%20Developer%20%7C%20Patent%20Holder%20%7C%20AI%20Builder&descAlignY=60&descSize=16&descColor=c77dff&stroke=9d4edd&strokeWidth=1.5" />
-
-<!-- ═══════════════════════ TYPING ANIMATION ═══════════════════════ -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=C77DFF&center=true&vCenter=true&random=false&width=750&height=70&lines=Application+Developer+%40+IBM+India+%F0%9F%9A%80;AEM+%7C+Node.js+%7C+C%2B%2B+%7C+Python+%7C+MongoDB;Published+Patent+Holder+%F0%9F%93%9C+%E2%80%94+AI+Crop+Protection;93%25+YOLOv8+Accuracy+in+Production+%F0%9F%A4%96;Building+Scalable+Systems+from+the+Ground+Up+%E2%9A%A1)](https://git.io/typing-svg)
-
-<!-- ═══════════════════════ SOCIAL BADGES ═══════════════════════ -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/abhinav3101/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f0c29"/>
-  </a>
-  <a href="mailto:abhinavsai27@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Mail%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f0c29"/>
-  </a>
-  <a href="https://leetcode.com/">
-    <img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0f0c29"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Abhi310124&color=c77dff&style=for-the-badge&label=PROFILE+VIEWS"/>
+  <a href="https://www.linkedin.com/in/abhinav3101/"><img src="https://img.shields.io/badge/LinkedIn-abhinav3101-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn"/></a>
+  <a href="mailto:abhinavsai27@gmail.com"><img src="https://img.shields.io/badge/Email-abhinavsai27-D14836?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email"/></a>
+  <a href="https://leetcode.com/u/Abhinav_3101/"><img src="https://img.shields.io/badge/LeetCode-Abhinav__3101-D29922?style=flat-square&logo=leetcode&logoColor=white&labelColor=0d1117" alt="LeetCode"/></a>
+  <a href="https://github.com/Abhi310124?tab=repositories"><img src="https://img.shields.io/badge/Repositories-13-8B949E?style=flat-square&logo=github&logoColor=white&labelColor=0d1117" alt="Repositories"/></a>
 </p>
 
-<!-- ═══════════════════════ ANIMATED DIVIDER ═══════════════════════ -->
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
-</div>
-
 ---
 
-## 🧑‍💻 About Me
+## 01 · WHOAMI
 
-<img align="right" alt="Coding" width="360" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
+```text
+ROLE          Application Developer @ IBM India
+FOCUS         Enterprise content management on Adobe Experience Manager
+PATENT        IN 202541034995 · AI-driven crop protection · filed 2025
+EDUCATION     B.E. Computer Science · Sathyabama Institute · GPA 8.32/10
+LOCATION      Guntur, Andhra Pradesh, India  (UTC+5:30)
 
-```javascript
-const abhinav = {
-    pronouns   : "He / Him",
-    role       : "Application Developer @ IBM India 🏢",
-    location   : "Andhra Pradesh, India 🇮🇳",
-    patent     : "AI Crop Protection — #202541034995 📜",
+INTEREST      What happens between the register write and the HTTP response.
+              I like knowing the whole path down — which is why the same
+              GitHub account holds a hand-written Cortex-M4 task scheduler
+              and a Next.js monorepo.
 
-    expertise  : {
-        enterprise : ["AEM", "Sling Models", "OSGi", "JCR"],
-        backend    : ["Node.js", "Express.js", "REST APIs"],
-        languages  : ["C++", "Python", "Java", "C"],
-        ai_iot     : ["YOLOv8", "OpenCV", "Raspberry Pi"],
-        database   : ["MongoDB", "Mongoose"],
-        auth       : ["JWT", "OAuth2", "Bcrypt"],
-    },
-
-    currentWork : "Enterprise CMS @ IBM using Adobe AEM ⚙️",
-    learning    : "Cloud architecture & advanced AEM patterns ☁️",
-    achievement : "93% ML accuracy in field-deployed IoT system 🤖",
-    funFact     : "My code actively protects real farmlands 🌾",
-
-    lifeLoop    : function() {
-        while (alive) { eat(); code(); build(); repeat(); }
-    }
-};
+CURRENTLY     AEM component architecture at IBM · bare-metal ARM after hours
 ```
 
-<br clear="right"/>
-
-<!-- DIVIDER -->
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
 ---
 
-## 🛠️ Tech Arsenal
+## 02 · RANGE
 
-<div align="center">
+Most of what I build sits somewhere on this stack. The right column is the
+repository where that layer actually lives — not aspiration, working code.
 
-| 🧠 Languages | 🔧 Backend & Enterprise |
-|:---:|:---:|
-| ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![AEM](https://img.shields.io/badge/Adobe%20AEM-FF0000?style=for-the-badge&logo=adobe&logoColor=white) |
-| 🗄️ **Database & Auth** | 🤖 **AI / IoT** |
-| ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=c77dff) ![OAuth2](https://img.shields.io/badge/OAuth2-EB5424?style=for-the-badge&logo=auth0&logoColor=white) | ![YOLOv8](https://img.shields.io/badge/YOLOv8-00B4D8?style=for-the-badge&logo=yolo&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![RPi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white) |
-| 🛠️ **Tools** | 💻 **Operating Systems** |
-| ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white) |
-
-</div>
-
-<!-- SKILL ICONS ROW -->
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,nodejs,express,mongodb,git,linux,vscode,arduino,raspberrypi,opencv,postman&theme=dark&perline=15" />
-</div>
-
-<!-- DIVIDER -->
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Abhi310124&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=c77dff&icon_color=e0aaff&text_color=ffffff&count_private=true&include_all_commits=true&ring_color=9d4edd" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhi310124&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=c77dff&text_color=ffffff&langs_count=8" />
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Abhi310124&theme=tokyonight&hide_border=true&background=0f0c29&ring=c77dff&fire=e0aaff&currStreakLabel=c77dff&sideLabels=9d4edd&dates=8b949e&stroke=302b63)](https://git.io/streak-stats)
-
-</div>
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Abhi310124&bg_color=0f0c29&color=c77dff&line=9d4edd&point=e0aaff&area=true&area_color=302b63&hide_border=true&radius=8&custom_title=Abhinav%27s%20Contribution%20Graph)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
-<!-- DIVIDER -->
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Abhi310124&theme=dracula&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
-<!-- DIVIDER -->
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/Abhi310124/Scalable-Video-Hosting-Backend">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Abhi310124&repo=Scalable-Video-Hosting-Backend&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=c77dff&text_color=ffffff&icon_color=e0aaff" />
-</a>
-<a href="https://github.com/Abhi310124/An-Intelligent-IoT-Based-Crop-Protection-System-with-AI-Driven-Animal-Detection-and-Water-Management">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Abhi310124&repo=An-Intelligent-IoT-Based-Crop-Protection-System-with-AI-Driven-Animal-Detection-and-Water-Management&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=c77dff&text_color=ffffff&icon_color=e0aaff" />
-</a>
-
-</div>
-
-<br/>
-
-<table align="center">
-<tr>
-<td width="50%" valign="top">
-
-### 🎬 Scalable Video Hosting Backend
-
-> Production-grade YouTube-clone REST API
-
-![Node](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![JWT](https://img.shields.io/badge/-JWT-black?style=flat&logo=jsonwebtokens&logoColor=c77dff)
-
-- 🔐 JWT access + refresh token rotation
-- 🔒 Bcrypt password hashing
-- 📦 Clean MVC + Mongoose validation
-- 🎯 Videos · Comments · Likes · Subs
-
-</td>
-<td width="50%" valign="top">
-
-### 🌾 AI Crop Protection `📜 PATENT`
-
-> Patent No. 202541034995 — 2025
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/-YOLOv8-00B4D8?style=flat)
-![RPi](https://img.shields.io/badge/-Raspberry%20Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)
-
-- 🦊 YOLOv8 — **93% detection accuracy**
-- 💧 MCP3208 ADC water-level sensing
-- 🔊 Automated deterrent alerts
-- 📡 Live Blynk IoT dashboard
-
-</td>
-</tr>
-</table>
-
-<!-- DIVIDER -->
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
----
-
-## 🏅 Highlights
-
-<div align="center">
-
-| 🏅 | Achievement | Details |
-|:--:|:---:|:---|
-| 📜 | **Patent Holder** | AI Crop Protection System — Application No. 202541034995 (2025) |
-| 🏢 | **IBM Developer** | Application Developer — Adobe Experience Manager |
-| 🤖 | **93% ML Accuracy** | YOLOv8 in real-world field-deployed IoT environment |
-| 🎓 | **CSE Graduate** | Sathyabama Institute of Science & Technology — GPA 8.32/10 |
-| ⚙️ | **AEM Specialist** | Sling Models · JCR · OSGi · Workflows · Enterprise CMS |
-| 💡 | **DSA Practitioner** | Strong C++ foundations · Active LeetCode problem-solver |
-
-</div>
-
-<!-- DIVIDER -->
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abhi310124/Abhi310124/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abhi310124/Abhi310124/output/github-contribution-grid-snake.svg"/>
-  <img alt="snake animation" src="https://raw.githubusercontent.com/Abhi310124/Abhi310124/output/github-contribution-grid-snake-dark.svg"/>
-</picture>
-
-</div>
-
-<details>
-<summary><b>⚙️ Activate the snake — click to expand</b></summary>
-
-Create `.github/workflows/snake.yml` in your `Abhi310124/Abhi310124` repo:
-
-```yaml
-name: Generate Snake
-
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
-
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v3
-      - uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-      - uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+```text
+        ┌──────────────────────────────────────────────┬─────────────────────┐
+  L7    │  Web & Mobile      Next.js · TS · Tailwind   │  Smart-Waste-Mgmt   │
+        ├──────────────────────────────────────────────┼─────────────────────┤
+  L6    │  Services & APIs   Node · Express · JWT      │  Video-Hosting-BE   │
+        ├──────────────────────────────────────────────┼─────────────────────┤
+  L5    │  Enterprise CMS    AEM · Sling · OSGi · JCR  │  IBM  (day job)     │
+        ├──────────────────────────────────────────────┼─────────────────────┤
+  L4    │  Applied CV / ML   YOLOv8 · OpenCV           │  Crop-Protection    │
+        ├──────────────────────────────────────────────┼─────────────────────┤
+  L3    │  OS Internals      schedulers · semaphores   │  Operating-System   │
+        ├──────────────────────────────────────────────┼─────────────────────┤
+  L2    │  Kernel / RTOS     PendSV switch · SysTick   │  MCU-Projects       │
+        ├──────────────────────────────────────────────┼─────────────────────┤
+  L1    │  Silicon           Cortex-M4 MMIO · NVIC     │  MCU-Projects       │
+        └──────────────────────────────────────────────┴─────────────────────┘
 ```
 
-</details>
+---
 
-<!-- DIVIDER -->
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+## 03 · SELECTED WORK
+
+### ◆ AI Crop Protection System &nbsp;`PATENT IN 202541034995`
+
+Field-deployed farm surveillance on a Raspberry Pi 5. YOLOv8 identifies
+crop-damaging animals from a live camera feed at **93% detection accuracy**,
+triggers species-appropriate deterrent audio, reads soil water level through an
+MCP3208 ADC, and pushes alerts to a Blynk IoT dashboard for remote management.
+
+```text
+STACK     Python · YOLOv8 · OpenCV · Raspberry Pi 5 · MCP3208 · Blynk
+STATUS    Patent filed 2025 · deployed on real farmland
+```
+
+[`→ repository`](https://github.com/Abhi310124/An-Intelligent-IoT-Based-Crop-Protection-System-with-AI-Driven-Animal-Detection-and-Water-Management)
 
 ---
 
-<!-- ═══════════════════════ FOOTER ═══════════════════════ -->
-<div align="center">
+### ◆ MCU-Projects — Bare-Metal STM32F407
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3460,40:302b63,80:0f0c29,100:000000&height=160&section=footer&text=Let%27s+Connect+%26+Build+%F0%9F%9A%80&fontSize=26&fontColor=c77dff&animation=twinkling&fontAlignY=55"/>
+Eleven progressive firmware projects on a Cortex-M4, written with **no HAL, no
+CMSIS and no RTOS** — every peripheral driven by register addresses taken from
+RM0090. It builds from clock-gating a GPIO port to a hand-written preemptive
+scheduler: five tasks, per-task stacks carved out of SRAM by hand, task control
+blocks, `PendSV` context switching and a SysTick tick.
 
-### 💬 *"Build reliable systems. Solve real problems. Ship with confidence."*
+```text
+COVERS    MMIO & clock gating · EXTI/NVIC routing · WFI sleep & wake
+          fault handlers that decode the stacked PC · MSP→PSP switch
+          DWT cycle-counter timing · preemptive context switching
+STACK     C · ARM assembly · arm-none-eabi-gcc · STM32CubeIDE
+```
+
+[`→ repository`](https://github.com/Abhi310124/MCU-Projects)
+
+---
+
+### ◆ Scalable Video Hosting Backend
+
+A production-shaped REST API for video hosting. Layered MVC under `src/` —
+controllers, models, routes, middlewares, database and utils kept separate —
+with JWT access and refresh token rotation, bcrypt password hashing, and
+Mongoose schema validation across videos, comments, likes and subscriptions.
+
+```text
+STACK     Node.js · Express · MongoDB · Mongoose · JWT · bcrypt
+```
+
+[`→ repository`](https://github.com/Abhi310124/Scalable-Video-Hosting-Backend)
+
+---
+
+### ◆ Smart Waste Management
+
+A multi-target monorepo — `web/`, `mobile/` and `backend/` alongside a Next.js
+App Router frontend — built with TypeScript, Tailwind and shadcn/ui components.
+
+```text
+STACK     Next.js · TypeScript · Tailwind · shadcn/ui · pnpm
+```
+
+[`→ repository`](https://github.com/Abhi310124/Smart-Waste-Management)
+
+---
+
+### ◆ Operating-System — Concurrency From Scratch
+
+CPU scheduling and synchronisation primitives implemented directly in C/C++
+rather than described: FCFS, SJF non-preemptive and round-robin schedulers;
+dining philosophers, producer–consumer, reader–writer and raw semaphores;
+zombie and orphan process demonstrations; deliberate race conditions. Includes
+solved LeetCode concurrency problems (`1203`, `1316`).
+
+```text
+STACK     C · C++ · POSIX threads
+```
+
+[`→ repository`](https://github.com/Abhi310124/Operating-System)
+
+---
+
+## 04 · REPOSITORY INDEX
+
+| Repository | Domain | Language |
+|:---|:---|:---|
+| [MCU-Projects](https://github.com/Abhi310124/MCU-Projects) | Bare-metal STM32F407 firmware · preemptive scheduler | C · ASM |
+| [Crop Protection](https://github.com/Abhi310124/An-Intelligent-IoT-Based-Crop-Protection-System-with-AI-Driven-Animal-Detection-and-Water-Management) | Patented AI/IoT farm surveillance | Python |
+| [Operating-System](https://github.com/Abhi310124/Operating-System) | Schedulers, semaphores, process states | C++ |
+| [Scalable-Video-Hosting-Backend](https://github.com/Abhi310124/Scalable-Video-Hosting-Backend) | Layered REST API with JWT rotation | JavaScript |
+| [Smart-Waste-Management](https://github.com/Abhi310124/Smart-Waste-Management) | Next.js monorepo · web + mobile + backend | TypeScript |
+| [Smart-Device-Management-Platform](https://github.com/Abhi310124/Smart-Device-Management-Platform) | Device management API surface | JavaScript |
+| [NodeJS_Projects](https://github.com/Abhi310124/NodeJS_Projects) | Servers, filesystem, custom logging | JavaScript |
+| [JS-Projects](https://github.com/Abhi310124/JS-Projects) | DOM, events, localStorage exercises | JavaScript |
+| [Forest-Fire-Prediction](https://github.com/Abhi310124/Forest-Fire-Prediction) | Predictive modelling | Python |
+| [Blood-Vessel-Segmentation](https://github.com/Abhi310124/Blood-Vessel-Segmentation-For-Retinal-Disease) | Retinal image segmentation | MATLAB |
+| [Ionospheric Anomalies](https://github.com/Abhi310124/Predicting-the-ionopsheric-anamalies-) | Time-series anomaly detection | Jupyter |
+| [Resume_Parser](https://github.com/Abhi310124/Resume_Parser) | Flask resume parsing *(fork)* | HTML · Python |
+
+---
+
+## 05 · STACK
+
+```text
+LANGUAGES     C · C++ · Python · Java · JavaScript · TypeScript · ARM asm
+FIRMWARE      Cortex-M4 · raw MMIO · SysTick · NVIC / EXTI · PendSV · DWT
+ENTERPRISE    Adobe AEM · Sling Models · OSGi · JCR · AEM Workflows
+BACKEND       Node.js · Express · REST · JWT (access + refresh) · bcrypt
+DATA          MongoDB · Mongoose
+FRONTEND      Next.js · React · TypeScript · Tailwind · shadcn/ui
+AI / CV       YOLOv8 · OpenCV · predictive modelling · image segmentation
+HARDWARE      Raspberry Pi 5 · STM32F407 Discovery · MCP3208 ADC · Blynk
+TOOLING       Git · STM32CubeIDE · Postman · Linux · VS Code
+```
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts,nodejs,express,mongodb,nextjs,tailwind,opencv,raspberrypi,linux,git&theme=dark&perline=15" alt="stack"/>
+</p>
+
+---
+
+## 06 · ACTIVITY
+
+```text
+LANGUAGE DISTRIBUTION                         12 code repos  (+1 profile repo)
+
+  JavaScript · TypeScript   █████████████████░░░░░░░░░░░░░░░░░░░░░░░   5
+  C · C++ · ARM assembly    ███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   2
+  Python                    ███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   2
+  MATLAB                    ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   1
+  Jupyter Notebook          ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   1
+  HTML · Flask  (fork)      ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   1
+
+  Spread deliberately: firmware and OS work in C, services in JS/TS,
+  modelling in Python. The low-level repos are the ones I learn from.
+```
+
+<p align="center">
+  <img src="https://img.shields.io/github/last-commit/Abhi310124/MCU-Projects?style=flat-square&label=latest%20push&labelColor=0d1117&color=d29922" alt="Last commit"/>
+  <img src="https://img.shields.io/github/languages/count/Abhi310124/Smart-Waste-Management?style=flat-square&label=languages%20in%20monorepo&labelColor=0d1117&color=58a6ff" alt="Language count"/>
+  <img src="https://img.shields.io/github/repo-size/Abhi310124/Smart-Waste-Management?style=flat-square&label=largest%20repo&labelColor=0d1117&color=8b949e" alt="Repo size"/>
+</p>
+
+---
+
+## 07 · CONTACT
+
+```text
+EMAIL         abhinavsai27@gmail.com
+LINKEDIN      linkedin.com/in/abhinav3101
+LEETCODE      leetcode.com/u/Abhinav_3101
+LOCATION      Guntur, Andhra Pradesh, India  ·  UTC+5:30
+OPEN TO       backend & systems roles · embedded work · collaboration
+```
 
 <br/>
 
-**📍 Andhra Pradesh, India &nbsp;·&nbsp; 💼 Open to Opportunities &nbsp;·&nbsp; 🤝 Let's Collaborate**
-
-<br/>
-
-<img src="https://img.shields.io/badge/Made%20with-%F0%9F%92%9C%20%26%20Purple%20Fire-c77dff?style=for-the-badge&labelColor=0f0c29"/>
-
-</div>
+<p align="center">
+  <i>Build it low enough that you know why it works.</i>
+</p>
